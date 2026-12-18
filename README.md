@@ -1,6 +1,8 @@
 # Ex. No.  - SIMULATION ANALYSIS ON FOUR BAR CHAIN MECHANISM
 
-## DATE: 
+## DATE: 30/11/2026
+### Name: RAJA GOPAL V
+### Register Number: 212223240134
 
 ## AIM:
 
@@ -53,10 +55,14 @@
 
 
 ## Output:
+ 
+<img width="1046" height="488" alt="Screenshot 2026-11-30 085730" src="https://github.com/user-attachments/assets/5816c70e-ecc8-487c-ab63-835af22316d6" />
 
 
-### Name:
-### Register Number: 
+<img width="1262" height="572" alt="Screenshot 2026-11-30 090018" src="https://github.com/user-attachments/assets/e2028aeb-1f4b-4c0d-b7d9-8807d4d8d8f0" />
+
+
+
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
